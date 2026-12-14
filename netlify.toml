@@ -1,0 +1,4 @@
+# Netlify objavljuje sadržaj foldera cafecinema-site (statički sajt, bez build koraka)
+[build]
+  publish = "cafecinema-site"
+  command = ""
