@@ -313,6 +313,13 @@ h2 em{font-family:var(--serif);font-style:italic;color:var(--gold);letter-spacin
 .map-frame{border:1px solid var(--line);padding:12px;min-height:420px;display:flex}
 .map-frame iframe{width:100%;border:0;filter:grayscale(1) invert(.9) contrast(.9) sepia(.25);flex:1}
 
+/* ============ ČESTA PITANJA ============ */
+.faq-list{display:grid;grid-template-columns:1fr 1fr;gap:0 60px;margin-top:10px}
+.faq-item{padding:22px 0;border-bottom:1px solid var(--line)}
+.faq-item h3{font-family:var(--serif);font-weight:500;font-size:1.2rem;color:var(--cream);margin-bottom:8px;letter-spacing:.01em}
+.faq-item p{color:var(--cream-dim);font-size:.95rem}
+@media(max-width:900px){.faq-list{grid-template-columns:1fr}}
+
 /* ============ REZERVACIJE ============ */
 #rezervacije{
   background:
@@ -421,6 +428,118 @@ footer p{font-size:.78rem;letter-spacing:.14em;color:var(--cream-faint)}
   "sameAs": [
     "https://www.facebook.com/cafe.club.cinema",
     "https://www.instagram.com/cinema_caffe_club/"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Gde se nalazi Cafe Cinema u Kruševcu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cafe Cinema se nalazi u ulici Kajmakčalanska bb u Kruševcu, na uglu Kajmakčalanske i Čolak Antine."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Da li je Cafe Cinema bioskop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Cafe Cinema je kafić (caffe club) sa filmskom atmosferom — služimo kafu, koktele, smoothie i bezalkoholna pića. Nismo bioskop i ne prikazujemo filmove."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Koje je radno vreme Cafe Cinema?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Od nedelje do četvrtka radimo od 08 do 24h, a petkom i subotom od 08 do 01h."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Da li Cafe Cinema ima baštu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da, imamo letnju baštu koja radi u toplijem delu godine."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Da li u Cafe Cinema ima žive muzike?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da, povremeno organizujemo akustične večeri sa živom muzikom. Tačne termine objavljujemo na našem Instagram (@cinema_caffe_club) i Facebook profilu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Da li je potrebna rezervacija?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rezervacija nije obavezna, ali je preporučujemo za večeri žive muzike. Sto možete rezervisati telefonom, putem Vibera ili WhatsApp-a na +381 69 5777 579, ili preko forme na sajtu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Da li se može platiti karticom?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da, primamo gotovinu i platne kartice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Da li Cafe Cinema ima besplatan Wi-Fi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da, gostima je na raspolaganju besplatan Wi-Fi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Da li Cafe Cinema služi hranu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne, služimo samo piće: kafu, tople napitke, bezalkoholna pića, smoothie i koktele."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Da li se u Cafe Cinema mogu organizovati proslave?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne, ne organizujemo privatne proslave i rođendane."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kako je sa parkingom?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Parkiranje je moguće uz ulicu u blizini lokala."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Da li je dozvoljeno pušenje?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da, pušenje je dozvoljeno i u zatvorenom prostoru."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Da li su kućni ljubimci dobrodošli?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da, kućni ljubimci su dobrodošli."
+      }
+    }
   ]
 }
 </script>
@@ -634,10 +753,33 @@ footer p{font-size:.78rem;letter-spacing:.14em;color:var(--cream-faint)}
   </div>
 </section>
 
+<!-- ============ ČESTA PITANJA ============ -->
+<section id="pitanja">
+  <div class="wrap">
+    <h2 class="slate rv" data-n="scena 06">Česta pitanja</h2>
+    <h3 class="rv d1">Sve što treba <em>da znate</em></h3>
+    <div class="faq-list rv d2">
+      <div class="faq-item"><h3>Gde se nalazi Cafe Cinema u Kruševcu?</h3><p>Cafe Cinema se nalazi u ulici Kajmakčalanska bb u Kruševcu, na uglu Kajmakčalanske i Čolak Antine.</p></div>
+      <div class="faq-item"><h3>Da li je Cafe Cinema bioskop?</h3><p>Ne. Cafe Cinema je kafić (caffe club) sa filmskom atmosferom — služimo kafu, koktele, smoothie i bezalkoholna pića. Nismo bioskop i ne prikazujemo filmove.</p></div>
+      <div class="faq-item"><h3>Koje je radno vreme Cafe Cinema?</h3><p>Od nedelje do četvrtka radimo od 08 do 24h, a petkom i subotom od 08 do 01h.</p></div>
+      <div class="faq-item"><h3>Da li Cafe Cinema ima baštu?</h3><p>Da, imamo letnju baštu koja radi u toplijem delu godine.</p></div>
+      <div class="faq-item"><h3>Da li u Cafe Cinema ima žive muzike?</h3><p>Da, povremeno organizujemo akustične večeri sa živom muzikom. Tačne termine objavljujemo na našem Instagram (@cinema_caffe_club) i Facebook profilu.</p></div>
+      <div class="faq-item"><h3>Da li je potrebna rezervacija?</h3><p>Rezervacija nije obavezna, ali je preporučujemo za večeri žive muzike. Sto možete rezervisati telefonom, putem Vibera ili WhatsApp-a na +381 69 5777 579, ili preko forme na sajtu.</p></div>
+      <div class="faq-item"><h3>Da li se može platiti karticom?</h3><p>Da, primamo gotovinu i platne kartice.</p></div>
+      <div class="faq-item"><h3>Da li Cafe Cinema ima besplatan Wi-Fi?</h3><p>Da, gostima je na raspolaganju besplatan Wi-Fi.</p></div>
+      <div class="faq-item"><h3>Da li Cafe Cinema služi hranu?</h3><p>Ne, služimo samo piće: kafu, tople napitke, bezalkoholna pića, smoothie i koktele.</p></div>
+      <div class="faq-item"><h3>Da li se u Cafe Cinema mogu organizovati proslave?</h3><p>Ne, ne organizujemo privatne proslave i rođendane.</p></div>
+      <div class="faq-item"><h3>Kako je sa parkingom?</h3><p>Parkiranje je moguće uz ulicu u blizini lokala.</p></div>
+      <div class="faq-item"><h3>Da li je dozvoljeno pušenje?</h3><p>Da, pušenje je dozvoljeno i u zatvorenom prostoru.</p></div>
+      <div class="faq-item"><h3>Da li su kućni ljubimci dobrodošli?</h3><p>Da, kućni ljubimci su dobrodošli.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ REZERVACIJE ============ -->
 <section id="rezervacije">
   <div class="wrap res-wrap">
-    <h2 class="slate rv" data-n="scena 06" style="justify-content:center">Rezervacije</h2>
+    <h2 class="slate rv" data-n="scena 07" style="justify-content:center">Rezervacije</h2>
     <h3 class="rv d1">Rezervišite <em>svoj sto</em></h3>
     <p class="lead rv d2" style="margin:0 auto">Popunite formu ili nas pozovite direktno — potvrdićemo rezervaciju u najkraćem roku.</p>
 
